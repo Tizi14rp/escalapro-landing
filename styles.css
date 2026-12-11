@@ -76,12 +76,16 @@ a {
   text-decoration: none;
 }
 
-.brand svg {
+.brand img {
   flex-shrink: 0;
+  display: block;
 }
 
 .brand span.pro {
-  color: var(--accent);
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .nav-links {
