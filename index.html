@@ -3,401 +3,428 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EscalaPro — Diseño y desarrollo web para tu negocio</title>
-  <meta name="description" content="Diseñamos webs estáticas, informativas y atractivas a bajo costo para comercios, profesionales y pymes. Pedí tu presupuesto sin compromiso." />
-  <meta property="og:title" content="EscalaPro — Diseño y desarrollo web para tu negocio" />
-  <meta property="og:description" content="Sitios web rápidos, responsive y pensados para convertir visitas en clientes. Mirá nuestros ejemplos de diseño." />
+  <title>EscalaPro · Tu web lista, a precio de barrio</title>
+  <meta name="description" content="Webs para comercios y pymes desde $69.000 pago único, o $24.900 por mes con hosting y un cambio mensual incluidos. Te explicamos dominio y hosting sin vueltas." />
+  <meta property="og:title" content="EscalaPro · Tu web lista, a precio de barrio" />
+  <meta property="og:description" content="Planes claros para tener la web de tu negocio: pago único o abono mensual. Escribinos por WhatsApp." />
   <meta property="og:image" content="assets/portfolio-cover.png" />
   <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#2346e8" />
   <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <!-- ============ NAV ============ -->
   <nav class="nav" id="nav">
-    <div class="wrap">
-      <a href="#top" class="brand">
-        <img src="assets/logo-icon.svg" width="30" height="30" alt="" />
-        <span>Escala<span class="pro">Pro</span></span>
+    <div class="wrap nav-in">
+      <a href="#top" class="brand" aria-label="EscalaPro, inicio">
+        <img src="assets/logo-icon.svg" width="32" height="32" alt="" />
+        <span>Escala<b>Pro</b></span>
       </a>
-      <ul class="nav-links">
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#proceso">Proceso</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-        <li class="nav-links-mobile-cta">
-          <a class="btn btn-primary btn-sm" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20pedir%20un%20presupuesto%20para%20mi%20sitio%20web" target="_blank" rel="noopener">Pedir presupuesto</a>
-        </li>
-        <li class="nav-links-mobile-cta">
-          <a class="btn btn-ghost btn-sm" href="https://instagram.com/escalapro.ar" target="_blank" rel="noopener">Instagram @escalapro.ar</a>
-        </li>
-      </ul>
-      <div class="nav-cta">
-        <a class="btn btn-ghost btn-sm" href="https://instagram.com/escalapro.ar" target="_blank" rel="noopener">Instagram</a>
-        <a class="btn btn-primary btn-sm" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20pedir%20un%20presupuesto%20para%20mi%20sitio%20web" target="_blank" rel="noopener">Pedir presupuesto</a>
+      <div class="nav-links">
+        <a href="#planes">Planes</a>
+        <a href="#dominio">Dominio y hosting</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#preguntas">Preguntas</a>
       </div>
-      <button class="burger" id="burger" aria-label="Abrir menú">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
+      <a class="btn btn-lime btn-sm" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20mi%20web" target="_blank" rel="noopener">Quiero mi web</a>
     </div>
   </nav>
 
+  <!-- ============ HERO ============ -->
   <header class="hero" id="top">
-    <div class="wrap">
-      <div>
-        <span class="eyebrow"><span class="dot"></span>Diseño &amp; desarrollo web</span>
-        <h1>Tu negocio también merece una <span class="accent">página web atractiva</span>.</h1>
-        <p class="lead">Diseñamos webs estáticas, informativas y atractivas para comercios, profesionales y pymes. Simples, rápidas, responsive y a bajo costo, para que tu negocio se muestre y te encuentren más clientes.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20pedir%20un%20presupuesto%20para%20mi%20sitio%20web" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.05-1.33A10 10 0 1012 2zm0 18.2a8.18 8.18 0 01-4.17-1.14l-.3-.18-3.1.82.83-3.02-.2-.31A8.2 8.2 0 1112 20.2zm4.52-6.13c-.25-.12-1.47-.72-1.7-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.21-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
-            Pedir presupuesto
+    <svg class="stairs-bg" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+      <path class="stairs-line" d="M-20 560 H200 V460 H420 V360 H640 V260 H860 V160 H1080 V60 H1240" />
+    </svg>
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="tag reveal"><span class="pulse"></span>Diseño web para negocios de CABA y alrededores</p>
+        <h1 class="reveal">
+          La web de tu
+          <span class="rotator"><span class="rot-word" id="rot-word">cafetería</span></span>
+          <br />lista para vender.
+        </h1>
+        <p class="lead reveal">Te armamos una página linda, rápida y fácil de compartir, con botón directo a tu WhatsApp. Precios claros desde el primer mensaje.</p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-lime" href="#planes">Ver planes y precios
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-ghost" href="#portfolio">Ver portfolio</a>
+          <a class="btn btn-line" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20tengo%20una%20consulta" target="_blank" rel="noopener">Hablemos por WhatsApp</a>
         </div>
-        <div class="hero-meta">
-          <div>
-            <strong>100%</strong>
-            <span>Responsive, mobile first</span>
-          </div>
-          <div>
-            <strong>A medida</strong>
-            <span>Presupuesto según tu proyecto</span>
-          </div>
-          <div>
-            <strong>Código fuente</strong>
-            <span>Te lo entregamos</span>
-          </div>
-        </div>
+        <ul class="hero-points reveal">
+          <li>Desde <b>$69.000</b> pago único</li>
+          <li>Se ve perfecto en el celu</li>
+          <li>Sin letra chica</li>
+        </ul>
       </div>
-      <div class="hero-visual">
-        <img src="assets/portfolio-cover.png" alt="Ejemplos de sitios web diseñados por EscalaPro" loading="eager" />
+
+      <div class="hero-visual reveal">
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-track">
+              <img src="assets/brasa-norte.webp" alt="Diseño de muestra para una parrilla" />
+              <img src="assets/nucleo-pilates.webp" alt="Diseño de muestra para un estudio de pilates" />
+              <img src="assets/pampa-studio.webp" alt="Diseño de muestra para una tienda de ropa" />
+              <img src="assets/ferreyra-asociados.webp" alt="Diseño de muestra para un estudio contable" />
+              <img src="assets/brasa-norte.webp" alt="" aria-hidden="true" />
+              <img src="assets/nucleo-pilates.webp" alt="" aria-hidden="true" />
+              <img src="assets/pampa-studio.webp" alt="" aria-hidden="true" />
+              <img src="assets/ferreyra-asociados.webp" alt="" aria-hidden="true" />
+            </div>
+          </div>
+        </div>
+        <div class="chip chip-a">Botón a WhatsApp</div>
+        <div class="chip chip-b">Mapa y horarios</div>
+        <div class="chip chip-c">Carga al toque</div>
       </div>
     </div>
   </header>
 
-  <section id="servicios" class="band-soft">
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Cafeterías</span><i></i><span>Gimnasios</span><i></i><span>Estudios profesionales</span><i></i><span>Tiendas de ropa</span><i></i><span>Restaurantes</span><i></i><span>Centros de estética</span><i></i><span>Consultorios</span><i></i><span>Emprendimientos</span><i></i>
+      <span>Cafeterías</span><i></i><span>Gimnasios</span><i></i><span>Estudios profesionales</span><i></i><span>Tiendas de ropa</span><i></i><span>Restaurantes</span><i></i><span>Centros de estética</span><i></i><span>Consultorios</span><i></i><span>Emprendimientos</span><i></i>
+    </div>
+  </div>
+
+  <!-- ============ PLANES ============ -->
+  <section id="planes" class="sec plans-sec">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span>Qué hacemos</span>
-        <h2>Una web simple que muestra tu negocio</h2>
-        <p>Webs estáticas e informativas: rápidas, económicas y fáciles de compartir.</p>
+      <div class="head reveal">
+        <p class="kicker">Planes y precios</p>
+        <h2>Elegí tu escalón.</h2>
+        <p>Pagás una vez y listo, o pagás por mes y nos ocupamos de todo. Vos elegís.</p>
       </div>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
-          </div>
-          <h3>Sitios institucionales</h3>
-          <p>Presentá tu negocio con una imagen profesional: quiénes son, qué ofrecen y cómo contactarlos.</p>
+
+      <div class="plans">
+        <article class="plan step-1 reveal">
+          <p class="plan-name">Vidriera</p>
+          <p class="plan-for">Para estar en internet ya, sin vueltas.</p>
+          <p class="price"><span class="cur">$</span>69.000</p>
+          <p class="price-note">Pago único</p>
+          <ul>
+            <li>Una página con hasta 5 secciones</li>
+            <li>Hasta 10 fotos</li>
+            <li>WhatsApp, Instagram, mapa y horarios</li>
+            <li>Publicada gratis, sin costo mensual</li>
+            <li class="no">Solo informativa: una vez entregada no incluye cambios</li>
+          </ul>
+          <a class="btn btn-line wide" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20me%20interesa%20el%20plan%20Vidriera" target="_blank" rel="noopener">Quiero la Vidriera</a>
+        </article>
+
+        <article class="plan step-2 reveal">
+          <p class="plan-name">Negocio</p>
+          <p class="plan-for">Para mostrar todo lo que ofrecés.</p>
+          <p class="price"><span class="cur">$</span>149.000</p>
+          <p class="price-note">Pago único</p>
+          <ul>
+            <li>Hasta 4 páginas o secciones grandes</li>
+            <li>Carta o catálogo de hasta 30 productos</li>
+            <li>Formulario de contacto</li>
+            <li>Preparada para aparecer en Google</li>
+            <li>30 días de cambios incluidos</li>
+          </ul>
+          <a class="btn btn-line wide" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20me%20interesa%20el%20plan%20Negocio" target="_blank" rel="noopener">Quiero el plan Negocio</a>
+        </article>
+
+        <article class="plan plan-hot step-3 reveal">
+          <span class="ribbon">Sin pago inicial</span>
+          <p class="plan-name">Siempre al día</p>
+          <p class="plan-for">Para quien cambia precios, fotos o la carta seguido.</p>
+          <p class="price"><span class="cur">$</span>24.900<small>/mes</small></p>
+          <p class="price-note">Mínimo 6 meses</p>
+          <ul>
+            <li>Todo lo del plan Negocio</li>
+            <li><b>1 modificación por mes</b> incluida</li>
+            <li>Hosting incluido, no pagás nada más</li>
+            <li>Soporte directo por WhatsApp</li>
+            <li>Si algo falla, lo arreglamos nosotros</li>
+          </ul>
+          <a class="btn btn-lime wide" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20me%20interesa%20el%20plan%20mensual%20Siempre%20al%20d%C3%ADa" target="_blank" rel="noopener">Quiero el mensual</a>
+        </article>
+
+        <article class="plan step-4 reveal">
+          <p class="plan-name">A medida</p>
+          <p class="plan-for">Para cuando la web tiene que trabajar por vos.</p>
+          <p class="price"><span class="from">desde</span><span class="cur">$</span>290.000</p>
+          <p class="price-note">Pago único, se cotiza</p>
+          <ul>
+            <li>Turnos, pedidos o reservas online</li>
+            <li>Panel para que cargues tus cosas</li>
+            <li>Lo que tu negocio necesite</li>
+          </ul>
+          <a class="btn btn-line wide" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20cotizar%20una%20web%20a%20medida" target="_blank" rel="noopener">Pedir cotización</a>
+        </article>
+      </div>
+
+      <div class="content-note reveal">
+        <div class="cn-icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4v-4h4v-4h4V8h4V4"/></svg></div>
+        <div>
+          <h3>El precio depende de cuánto contenido tengas</h3>
+          <p>Los precios de arriba son el punto de partida. Si tu web necesita más secciones, más productos o más fotos, suma un poco. Por ejemplo: <b>+$15.000 por sección extra</b> o <b>+$10.000 cada 10 productos más</b>. Siempre te pasamos el precio final antes de arrancar.</p>
         </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+      </div>
+
+      <p class="mod-def reveal"><b>¿Qué es una modificación?</b> Un cambio puntual: actualizar precios, cambiar fotos, horarios o un texto. Si un mes no la usás, no se acumula.</p>
+    </div>
+  </section>
+
+  <!-- ============ DOMINIO Y HOSTING ============ -->
+  <section id="dominio" class="sec dom-sec">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="kicker">Sin palabras raras</p>
+        <h2>¿Dominio? ¿Hosting?<br />Te lo explicamos fácil.</h2>
+        <p>Pensá tu web como un local en la calle.</p>
+      </div>
+
+      <div class="dom-grid">
+        <div class="dom-card reveal">
+          <div class="dom-ill">
+            <div class="urlbar"><svg class="lock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span class="typed" id="typed">tunegocio.com.ar</span><span class="caret"></span></div>
           </div>
-          <h3>Landing page</h3>
-          <p>Una página enfocada en tu servicio o producto, con botón directo a WhatsApp.</p>
+          <h3>El dominio es la dirección</h3>
+          <p>Es el nombre que la gente escribe para encontrarte, como <b>tunegocio.com.ar</b>. Se paga una vez por año a NIC Argentina, el registro oficial: hoy son <b>$8.500 por año</b> y queda a tu nombre. Te ayudamos con el trámite.</p>
         </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+
+        <div class="dom-card reveal">
+          <div class="dom-ill">
+            <div class="shop">
+              <div class="shop-roof"></div>
+              <div class="shop-body"><span class="shop-door"></span><span class="shop-win"></span></div>
+            </div>
           </div>
-          <h3>Catálogo informativo</h3>
-          <p>Mostrá tus productos o trabajos con fotos, descripciones y precios de referencia.</p>
+          <h3>El hosting es el local</h3>
+          <p>Es el lugar donde “vive” tu web para que esté prendida las 24 horas. En los planes de pago único te la publicamos <b>gratis</b>. En el mensual, el hosting ya está <b>incluido</b>.</p>
         </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+
+        <div class="dom-card dom-free reveal">
+          <div class="dom-ill">
+            <div class="urlbar alt"><svg class="lock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg><span>tunegocio.pages.dev</span></div>
           </div>
-          <h3>Diseño responsive</h3>
-          <p>Tu web se ve bien en celular, tablet y computadora.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-          </div>
-          <h3>Código fuente tuyo</h3>
-          <p>Recibís los archivos de tu web, listos para publicar donde quieras.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/><path d="M2 12h20"/></svg>
-          </div>
-          <h3>Te guiamos para publicarla</h3>
-          <p>La subimos por vos o te explicamos cómo hacerlo, y te enseñamos a conseguir tu dominio propio. Hosting y dominio los gestionás vos.</p>
+          <h3>¿Y si no quiero pagar dominio?</h3>
+          <p>No hace falta. Tu web funciona igual con una dirección gratuita, del estilo <b>tunegocio.pages.dev</b>. Si después querés tu dominio propio, lo conectamos.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="portfolio">
+  <!-- ============ TRABAJOS ============ -->
+  <section id="trabajos" class="sec work-sec">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span>Portfolio</span>
-        <h2>Así podría verse tu negocio online</h2>
-        <p>Diseños conceptuales pensados por rubro, para mostrarte estilos y calidad de diseño. Las funciones interactivas que se ven en los ejemplos (reservas, carrito, portales) no están incluidas: trabajamos webs estáticas e informativas.</p>
+      <div class="head reveal">
+        <p class="kicker">Diseños de muestra</p>
+        <h2>Así se puede ver la tuya.</h2>
+        <p>Diseños de muestra por rubro, para que veas el nivel. Cada web se hace a medida de tu marca.</p>
       </div>
+    </div>
+    <div class="work-strip">
+      <figure class="work reveal"><img src="assets/brasa-norte.webp" alt="Diseño de muestra para una parrilla" loading="lazy" /><figcaption><b>Gastronomía</b> Carta, horarios y ubicación</figcaption></figure>
+      <figure class="work reveal"><img src="assets/nucleo-pilates.webp" alt="Diseño de muestra para un estudio de pilates" loading="lazy" /><figcaption><b>Bienestar</b> Clases, planes y contacto</figcaption></figure>
+      <figure class="work reveal"><img src="assets/pampa-studio.webp" alt="Diseño de muestra para una tienda de ropa" loading="lazy" /><figcaption><b>Tiendas</b> Catálogo con pedidos por WhatsApp</figcaption></figure>
+      <figure class="work reveal"><img src="assets/ferreyra-asociados.webp" alt="Diseño de muestra para un estudio contable" loading="lazy" /><figcaption><b>Servicios</b> Web institucional profesional</figcaption></figure>
+    </div>
+  </section>
 
-      <div class="portfolio-grid">
-        <article class="portfolio-card">
-          <div class="portfolio-shot">
-            <img src="assets/brasa-norte.webp" alt="Diseño web para Brasa Norte, parrilla en Palermo" loading="lazy" />
-          </div>
-          <div class="portfolio-body">
-            <div class="portfolio-tag">Gastronomía</div>
-            <h3>Brasa Norte</h3>
-            <p>Sitio web informativo para una parrilla de Palermo.</p>
-            <ul class="feature-list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Horarios y ubicación</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Carta digital</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>100% responsive</li>
-            </ul>
-          </div>
-        </article>
+  <!-- ============ CÓMO ============ -->
+  <section class="sec how-sec">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="kicker">Cómo funciona</p>
+        <h2>Tres pasos y estás online.</h2>
+      </div>
+      <ol class="how">
+        <li class="reveal"><span>1</span><h3>Nos escribís</h3><p>Nos contás qué hace tu negocio y te pasamos el precio final.</p></li>
+        <li class="reveal"><span>2</span><h3>La diseñamos</h3><p>Te mostramos cómo queda y la ajustamos con vos antes de publicarla.</p></li>
+        <li class="reveal"><span>3</span><h3>Sale al mundo</h3><p>La publicamos y te dejamos el link listo para compartir.</p></li>
+      </ol>
+    </div>
+  </section>
 
-        <article class="portfolio-card">
-          <div class="portfolio-shot">
-            <img src="assets/pampa-studio.webp" alt="Diseño web para Pampa Studio, tienda de ropa online" loading="lazy" />
-          </div>
-          <div class="portfolio-body">
-            <div class="portfolio-tag">Tienda online</div>
-            <h3>Pampa Studio</h3>
-            <p>Catálogo web de ropa con pedidos por WhatsApp.</p>
-            <ul class="feature-list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Catálogo de productos</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Galería de fotos</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Pedidos por WhatsApp</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="portfolio-card">
-          <div class="portfolio-shot">
-            <img src="assets/nucleo-pilates.webp" alt="Diseño web para Núcleo Pilates, estudio de pilates" loading="lazy" />
-          </div>
-          <div class="portfolio-body">
-            <div class="portfolio-tag">Salud y bienestar</div>
-            <h3>Núcleo Pilates</h3>
-            <p>Web con horarios, planes y contacto para un estudio de pilates.</p>
-            <ul class="feature-list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Grilla de horarios</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Planes y precios</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Contacto directo</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="portfolio-card">
-          <div class="portfolio-shot">
-            <img src="assets/ferreyra-asociados.webp" alt="Diseño web para Ferreyra & Asociados, estudio contable" loading="lazy" />
-          </div>
-          <div class="portfolio-body">
-            <div class="portfolio-tag">Servicios profesionales</div>
-            <h3>Ferreyra &amp; Asociados</h3>
-            <p>Sitio institucional para un estudio contable.</p>
-            <ul class="feature-list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Servicios y equipo</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Datos de contacto</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Diseño profesional</li>
-            </ul>
-          </div>
-        </article>
+  <!-- ============ PREGUNTAS ============ -->
+  <section id="preguntas" class="sec faq-sec">
+    <div class="wrap faq-wrap">
+      <div class="head reveal">
+        <p class="kicker">Preguntas</p>
+        <h2>Lo que todos preguntan.</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal">
+          <summary>¿Puedo cambiar algo en el plan Vidriera después?</summary>
+          <p>Sí, pero cada cambio se cotiza aparte. Si sabés que vas a cambiar cosas seguido, te conviene el mensual: trae una modificación por mes.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Tengo que saber de computación?</summary>
+          <p>No. Nos mandás textos, fotos y logo por WhatsApp y nosotros hacemos el resto.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿La web es mía?</summary>
+          <p>En los planes de pago único, sí: te entregamos los archivos de tu web. El dominio, si lo sacás, queda siempre a tu nombre.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Qué pasa cuando terminan los 6 meses del mensual?</summary>
+          <p>Seguís mes a mes y lo das de baja cuando quieras.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <section id="proceso" class="band-soft">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span>Proceso</span>
-        <h2>Cómo trabajamos</h2>
-        <p>Un proceso simple y transparente, de la idea al sitio publicado.</p>
-      </div>
-      <div class="process-grid">
-        <div class="process-step">
-          <span class="num">01</span>
-          <h3>Contanos tu negocio</h3>
-          <p>Nos escribís por WhatsApp o Instagram y charlamos sobre qué necesitás.</p>
+  <!-- ============ CONTACTO ============ -->
+  <section id="contacto" class="sec cta-sec">
+    <div class="wrap cta-grid">
+      <div class="cta-copy reveal">
+        <h2>¿Arrancamos con tu web?</h2>
+        <p>Escribinos, contanos qué hace tu negocio y te pasamos el precio final.</p>
+        <div class="cta-btns">
+          <a class="btn btn-lime" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20mi%20web" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.05-1.33A10 10 0 1012 2zm0 18.2a8.18 8.18 0 01-4.17-1.14l-.3-.18-3.1.82.83-3.02-.2-.31A8.2 8.2 0 1112 20.2zm4.52-6.13c-.25-.12-1.47-.72-1.7-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.21-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+            WhatsApp
+          </a>
+          <a class="btn btn-line" href="https://instagram.com/escalapro.ar" target="_blank" rel="noopener">@escalapro.ar</a>
         </div>
-        <div class="process-step">
-          <span class="num">02</span>
-          <h3>Propuesta y presupuesto</h3>
-          <p>Te armamos una propuesta de diseño y un presupuesto a medida, sin letra chica.</p>
-        </div>
-        <div class="process-step">
-          <span class="num">03</span>
-          <h3>Diseño y desarrollo</h3>
-          <p>Diseñamos y programamos tu sitio, con revisiones en el camino.</p>
-        </div>
-        <div class="process-step">
-          <span class="num">04</span>
-          <h3>Entrega y publicación</h3>
-          <p>Te entregamos el código fuente y la subimos por vos o te explicamos cómo publicarla.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="por-que">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span>Por qué EscalaPro</span>
-        <h2>Pensado para pymes y negocios locales</h2>
-        <p>Sabemos que cada negocio es distinto, por eso no vendemos plantillas genéricas.</p>
-      </div>
-      <div class="why-grid">
-        <div class="why-card">
-          <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-          <h3>Diseño a medida</h3>
-          <p>Nada de plantillas armadas: tu sitio se diseña pensando en tu marca y tu rubro.</p>
-        </div>
-        <div class="why-card">
-          <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-          <h3>Rápido y liviano</h3>
-          <p>Sitios optimizados que cargan rápido, en celular y en computadora.</p>
-        </div>
-        <div class="why-card">
-          <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-          <h3>Precio a medida</h3>
-          <p>El presupuesto se ajusta a tu proyecto: no hay un precio fijo para todos.</p>
-        </div>
-        <div class="why-card">
-          <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-          <h3>Comunicación directa</h3>
-          <p>Hablás directo con quien hace tu sitio, por WhatsApp o Instagram.</p>
-        </div>
-        <div class="why-card">
-          <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-          <h3>Te enseñamos el dominio</h3>
-          <p>Te explicamos cómo conseguir tu dominio propio. El hosting y el dominio los gestionás vos.</p>
-        </div>
-        <div class="why-card">
-          <div class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-          <h3>Código fuente tuyo</h3>
-          <p>Recibís los archivos de tu web para publicarla donde quieras.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="contacto" class="cta-final">
-    <div class="wrap">
-      <h2>¿Listo para tener tu web?</h2>
-      <p>Contanos sobre tu negocio y te mandamos una propuesta sin compromiso.</p>
-      <div class="cta-buttons">
-        <a class="btn btn-primary" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20pedir%20un%20presupuesto%20para%20mi%20sitio%20web" target="_blank" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.05-1.33A10 10 0 1012 2zm0 18.2a8.18 8.18 0 01-4.17-1.14l-.3-.18-3.1.82.83-3.02-.2-.31A8.2 8.2 0 1112 20.2zm4.52-6.13c-.25-.12-1.47-.72-1.7-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.21-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
-          Escribinos por WhatsApp
-        </a>
-        <a class="btn btn-ghost" href="https://instagram.com/escalapro.ar" target="_blank" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-          @escalapro.ar
-        </a>
       </div>
 
-      <div class="form-divider"><span>o contanos por escrito</span></div>
-
-      <form id="contact-form" class="contact-form" novalidate>
-        <div class="field-row">
-          <div class="field">
-            <label for="f-nombre">Nombre</label>
-            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="80" />
-          </div>
-          <div class="field">
-            <label for="f-contacto">Email o WhatsApp</label>
-            <input id="f-contacto" name="contacto" type="text" autocomplete="email" required minlength="5" maxlength="120" />
-          </div>
+      <form id="contact-form" class="form reveal" novalidate>
+        <p class="form-title">O dejanos tus datos</p>
+        <div class="row">
+          <label>Nombre<input name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="80" /></label>
+          <label>Email o WhatsApp<input name="contacto" type="text" autocomplete="email" required minlength="5" maxlength="120" /></label>
         </div>
-        <div class="field">
-          <label for="f-rubro">Rubro de tu negocio</label>
-          <select id="f-rubro" name="rubro">
-            <option value="">Elegí una opción</option>
-            <option>Gastronomía</option>
-            <option>Tienda online</option>
-            <option>Salud y bienestar</option>
-            <option>Servicios profesionales</option>
-            <option>Otro</option>
-          </select>
+        <div class="row">
+          <label>Rubro
+            <select name="rubro">
+              <option value="">Elegí</option>
+              <option>Gastronomía</option>
+              <option>Tienda</option>
+              <option>Salud y bienestar</option>
+              <option>Servicios profesionales</option>
+              <option>Otro</option>
+            </select>
+          </label>
+          <label>Plan que te interesa
+            <select name="plan">
+              <option value="">Todavía no sé</option>
+              <option>Vidriera</option>
+              <option>Negocio</option>
+              <option>Siempre al día (mensual)</option>
+              <option>A medida</option>
+            </select>
+          </label>
         </div>
-        <div class="field">
-          <label for="f-mensaje">Contanos sobre tu proyecto</label>
-          <textarea id="f-mensaje" name="mensaje" rows="4" required minlength="5" maxlength="1000"></textarea>
-        </div>
-        <div class="field hp-field" aria-hidden="true">
-          <label for="f-empresa">No completar este campo</label>
-          <input id="f-empresa" name="empresa" type="text" tabindex="-1" autocomplete="off" />
-        </div>
-        <button type="submit" class="btn btn-primary form-submit">
-          <span class="btn-label">Enviar mensaje</span>
-        </button>
+        <label>Contanos de tu negocio<textarea name="mensaje" rows="3" required minlength="5" maxlength="900"></textarea></label>
+        <label class="hp" aria-hidden="true">No completar<input name="empresa" type="text" tabindex="-1" autocomplete="off" /></label>
+        <button type="submit" class="btn btn-lime wide form-submit"><span class="btn-label">Enviar</span></button>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
   </section>
 
-  <footer>
-    <div class="wrap">
-      <a href="#top" class="brand">
-        <img src="assets/logo-icon.svg" width="26" height="26" alt="" />
-        <span>Escala<span class="pro">Pro</span></span>
-      </a>
-      <ul class="footer-links">
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="https://wa.me/5491149142079" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="https://instagram.com/escalapro.ar" target="_blank" rel="noopener">Instagram</a></li>
-      </ul>
-      <div class="copy">© 2026 EscalaPro — Diseño y desarrollo web a medida.</div>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <a href="#top" class="brand"><img src="assets/logo-icon.svg" width="26" height="26" alt="" /><span>Escala<b>Pro</b></span></a>
+      <p>© 2026 EscalaPro · Diseño web en CABA. Precios en pesos argentinos.</p>
     </div>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20pedir%20un%20presupuesto%20para%20mi%20sitio%20web" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.05-1.33A10 10 0 1012 2zm0 18.2a8.18 8.18 0 01-4.17-1.14l-.3-.18-3.1.82.83-3.02-.2-.31A8.2 8.2 0 1112 20.2zm4.52-6.13c-.25-.12-1.47-.72-1.7-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.21-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+  <a class="wa-float" href="https://wa.me/5491149142079?text=Hola%20EscalaPro%2C%20quiero%20mi%20web" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.05-1.33A10 10 0 1012 2zm0 18.2a8.18 8.18 0 01-4.17-1.14l-.3-.18-3.1.82.83-3.02-.2-.31A8.2 8.2 0 1112 20.2zm4.52-6.13c-.25-.12-1.47-.72-1.7-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.21-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
   </a>
 
   <script>
-    const burger = document.getElementById('burger');
-    const nav = document.getElementById('nav');
-    burger.addEventListener('click', () => nav.classList.toggle('open'));
-    document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    // Palabra que rota en el título
+    const words = ['cafetería', 'gimnasio', 'estudio', 'tienda', 'consultorio', 'restaurante'];
+    const rot = document.getElementById('rot-word');
+    let wi = 0;
+    if (!reduce) {
+      setInterval(() => {
+        rot.classList.add('out');
+        setTimeout(() => {
+          wi = (wi + 1) % words.length;
+          rot.textContent = words[wi];
+          rot.classList.remove('out');
+        }, 380);
+      }, 2200);
+    }
+
+    // Aparición al hacer scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach((el, i) => {
+      el.style.setProperty('--d', (i % 4) * 90 + 'ms');
+      io.observe(el);
+    });
+
+    // Nav con fondo al bajar
+    const nav = document.getElementById('nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    // Dominio que se escribe solo
+    const typed = document.getElementById('typed');
+    const domains = ['tunegocio.com.ar', 'cafedelbarrio.com.ar', 'gymnorte.com.ar'];
+    let di = 0, ci = domains[0].length, deleting = true;
+    if (!reduce) {
+      const tick = () => {
+        if (deleting) {
+          ci--;
+          typed.textContent = domains[di].slice(0, ci);
+          if (ci <= 0) { deleting = false; di = (di + 1) % domains.length; }
+          return setTimeout(tick, 45);
+        }
+        ci++;
+        typed.textContent = domains[di].slice(0, ci);
+        if (ci >= domains[di].length) { deleting = true; return setTimeout(tick, 1800); }
+        setTimeout(tick, 85);
+      };
+      setTimeout(tick, 2200);
+    }
+
+    // Formulario
     const form = document.getElementById('contact-form');
     const status = document.getElementById('form-status');
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const submitBtn = form.querySelector('.form-submit');
-      const data = Object.fromEntries(new FormData(form).entries());
+      const btn = form.querySelector('.form-submit');
+      const raw = Object.fromEntries(new FormData(form).entries());
+      const plan = raw.plan ? 'Plan: ' + raw.plan + '\n' : '';
+      const data = { nombre: raw.nombre, contacto: raw.contacto, rubro: raw.rubro, mensaje: plan + (raw.mensaje || ''), empresa: raw.empresa };
 
       status.textContent = '';
       status.className = 'form-status';
-      submitBtn.disabled = true;
-      submitBtn.querySelector('.btn-label').textContent = 'Enviando...';
-
+      btn.disabled = true;
+      btn.querySelector('.btn-label').textContent = 'Enviando...';
       try {
-        const res = await fetch('/api/contacto', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(data),
-        });
+        const res = await fetch('/api/contacto', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
         const body = await res.json().catch(() => ({}));
-
         if (res.ok) {
-          status.textContent = '¡Listo! Te vamos a contactar a la brevedad.';
+          status.textContent = '¡Listo! Te escribimos a la brevedad.';
           status.className = 'form-status ok';
           form.reset();
         } else {
-          status.textContent = body.detail || 'No pudimos enviar tu mensaje. Probá por WhatsApp.';
+          status.textContent = (typeof body.detail === 'string' && body.detail) || 'Revisá los datos o escribinos por WhatsApp.';
           status.className = 'form-status error';
         }
       } catch (err) {
         status.textContent = 'No pudimos enviar tu mensaje. Probá por WhatsApp.';
         status.className = 'form-status error';
       } finally {
-        submitBtn.disabled = false;
-        submitBtn.querySelector('.btn-label').textContent = 'Enviar mensaje';
+        btn.disabled = false;
+        btn.querySelector('.btn-label').textContent = 'Enviar';
       }
     });
   </script>
