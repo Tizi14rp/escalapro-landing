@@ -100,5 +100,21 @@ async def health():
     return {"status": "ok"}
 
 
+# Sin Cache-Control, los navegadores (sobre todo el de Instagram) guardan
+# la página vieja y la siguen mostrando después de un deploy. Con no-cache
+# el navegador puede guardar la copia, pero pregunta al servidor antes de
+# usarla, así que siempre ve la última versión.
+NO_CACHE_SUFFIXES = (".html", ".css", ".js")
+
+
+@app.middleware("http")
+async def no_cache_paginas(request: Request, call_next):
+    response = await call_next(request)
+    path = request.url.path
+    if path == "/" or path.endswith(NO_CACHE_SUFFIXES):
+        response.headers["Cache-Control"] = "no-cache, must-revalidate"
+    return response
+
+
 STATIC_DIR = Path(__file__).resolve().parent
 app.mount("/", StaticFiles(directory=str(STATIC_DIR), html=True), name="static")
