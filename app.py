@@ -116,5 +116,5 @@ async def no_cache_paginas(request: Request, call_next):
     return response
 
 
-STATIC_DIR = Path(__file__).resolve().parent
+STATIC_DIR = Path(__file__).resolve().parent / "public"
 app.mount("/", StaticFiles(directory=str(STATIC_DIR), html=True), name="static")

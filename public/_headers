@@ -1,0 +1,17 @@
+# Cloudflare Pages: que el navegador pregunte siempre por la última versión
+# de la página y los estilos, así nadie ve una copia vieja después de un cambio.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/
+  Cache-Control: no-cache, must-revalidate
+
+/*.html
+  Cache-Control: no-cache, must-revalidate
+
+/privacidad
+  Cache-Control: no-cache, must-revalidate
+
+/*.css
+  Cache-Control: no-cache, must-revalidate
