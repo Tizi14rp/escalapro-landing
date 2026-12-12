@@ -288,3 +288,5 @@ p { margin: 0; }
 .form-legal a, .foot-links a { text-decoration: underline; text-underline-offset: 3px; }
 .foot-links { display: flex; gap: 16px; }
 .foot-links a { color: #fff; }
+.cta-copy .cta-mail { font-size: 16px; margin-top: 18px; }
+.cta-mail a { text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
