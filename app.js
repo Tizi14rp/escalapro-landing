@@ -227,12 +227,15 @@
     box.classList.remove('bump'); void box.offsetWidth; box.classList.add('bump');
     const from = shown, t0 = performance.now(), dur = 520;
     shown = target;
-    const step = (t) => {
-      const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    const final = () => { if (shown === target) el.innerHTML = pre + money(target) + post; };
+    const step = () => {
+      if (shown !== target) return;
+      const k = Math.max(0, Math.min(1, (performance.now() - t0) / dur)), e = 1 - Math.pow(1 - k, 3);
       el.innerHTML = pre + money(from + (target - from) * e) + post;
-      if (k < 1 && shown === target) requestAnimationFrame(step);
+      if (k < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
+    setTimeout(final, dur + 120); // por si el navegador frena la animación
   }
 
   function fit() {
