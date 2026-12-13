@@ -307,12 +307,28 @@
     const form = $('#contact-form');
     const status = $('#form-status');
     if (!form) return;
+    const aceptaBox = $('#f-acepta');
+    aceptaBox && aceptaBox.addEventListener('change', () => {
+      if (aceptaBox.checked) {
+        $('#consent').classList.remove('err');
+        if (status.classList.contains('err')) { status.textContent = ''; status.className = 'form-status'; }
+      }
+    });
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const btn = form.querySelector('.form-submit');
+      const acepta = $('#f-acepta');
+      const consent = $('#consent');
+      if (!acepta || !acepta.checked) {
+        status.textContent = 'Para enviar tenés que aceptar la política de privacidad.';
+        status.className = 'form-status err';
+        consent && consent.classList.add('err');
+        acepta && acepta.focus();
+        return;
+      }
       const raw = Object.fromEntries(new FormData(form).entries());
       const plan = raw.plan ? 'Plan: ' + raw.plan + '\n' : '';
-      const data = { nombre: raw.nombre, contacto: raw.contacto, rubro: raw.rubro, mensaje: plan + (raw.mensaje || ''), empresa: raw.empresa };
+      const data = { nombre: raw.nombre, contacto: raw.contacto, rubro: raw.rubro, mensaje: plan + (raw.mensaje || ''), empresa: raw.empresa, acepta: true };
       status.textContent = '';
       status.className = 'form-status';
       btn.disabled = true;

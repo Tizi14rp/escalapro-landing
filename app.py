@@ -36,6 +36,7 @@ class ContactoIn(BaseModel):
     rubro: str = Field(default="", max_length=80)
     mensaje: str = Field(min_length=5, max_length=1000)
     empresa: str = Field(default="", max_length=200)  # honeypot: un bot lo completa, una persona no lo ve
+    acepta: bool = False  # casilla "Acepto la política de privacidad"
 
 
 def _escape(value: str) -> str:
@@ -52,6 +53,12 @@ async def contacto(data: ContactoIn, request: Request):
         # Campo honeypot relleno: es un bot. Respondemos como si todo
         # hubiera salido bien para no darle pistas, pero no mandamos nada.
         return {"ok": True}
+
+    if data.acepta is not True:
+        raise HTTPException(
+            status_code=400,
+            detail="Para enviar tenés que aceptar la política de privacidad.",
+        )
 
     ip = request.client.host if request.client else "unknown"
     if _is_rate_limited(ip):
