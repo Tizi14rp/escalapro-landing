@@ -5,6 +5,8 @@ from pathlib import Path
 
 import httpx
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import PlainTextResponse
+from starlette.middleware.gzip import GZipMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
@@ -111,16 +113,32 @@ async def health():
 # la página vieja y la siguen mostrando después de un deploy. Con no-cache
 # el navegador puede guardar la copia, pero pregunta al servidor antes de
 # usarla, así que siempre ve la última versión.
-NO_CACHE_SUFFIXES = (".html", ".css", ".js")
+NO_CACHE_SUFFIXES = (".html", ".css", ".js", ".xml", ".txt")
+
+# La carpeta que se sirve es la raíz del repo, así que también están ahí
+# app.py, render.yaml, requirements.txt, etc. No son secretos, pero no
+# tienen que aparecer en Google ni poder abrirse desde la web.
+ARCHIVOS_PRIVADOS = {"/app.py", "/render.yaml", "/requirements.txt", "/.gitignore"}
 
 
 @app.middleware("http")
 async def no_cache_paginas(request: Request, call_next):
-    response = await call_next(request)
     path = request.url.path
+    if path in ARCHIVOS_PRIVADOS or "/." in path or path.endswith((".py", ".pyc", ".yaml", ".yml", ".md")):
+        return PlainTextResponse("No encontrado", status_code=404)
+    response = await call_next(request)
     if path == "/" or path.endswith(NO_CACHE_SUFFIXES):
         response.headers["Cache-Control"] = "no-cache, must-revalidate"
+    elif path.startswith("/assets/"):
+        # Las imágenes casi no cambian: el navegador las guarda una semana
+        # y la página carga más rápido la segunda vez.
+        response.headers["Cache-Control"] = "public, max-age=604800"
     return response
+
+
+# Comprime HTML, CSS y JS antes de mandarlos: pesan bastante menos y la
+# página carga más rápido, algo que Google tiene en cuenta.
+app.add_middleware(GZipMiddleware, minimum_size=1000)
 
 
 STATIC_DIR = Path(__file__).resolve().parent
