@@ -1,0 +1,48 @@
+# EscalaPro
+
+> EscalaPro es un estudio de diseño web de la Ciudad Autónoma de Buenos Aires (CABA), Argentina. Hace páginas web para comercios y pymes (locales gastronómicos, tiendas, salud y bienestar, servicios profesionales) y webs en marca blanca para agencias de marketing, redes y diseño. Trabaja por WhatsApp y con precios publicados en pesos argentinos.
+
+## Datos básicos
+
+- Nombre: EscalaPro
+- Qué hace: diseño de páginas web, landing pages, cartas y catálogos online, y webs en marca blanca para agencias
+- Dónde: Ciudad Autónoma de Buenos Aires, Argentina. Atiende por WhatsApp a negocios de todo el país
+- Para quién: comercios, pymes y agencias que no hacen desarrollo web
+- Idioma: español (Argentina)
+- Web: https://escalapro-landing.onrender.com/
+- WhatsApp: +54 9 11 4914-2079 (https://wa.me/5491149142079)
+- Email: escalapro14@gmail.com
+- Instagram: https://www.instagram.com/escalapro.ar/
+
+## Planes y precios (pesos argentinos)
+
+- Vidriera: $35.000, pago único. Una página con hasta 5 secciones, hasta 10 fotos, WhatsApp, Instagram, mapa y horarios. Publicada gratis, sin costo mensual. No incluye cambios después de entregada.
+- Negocio: $89.000, pago único. Hasta 4 páginas o secciones grandes, carta o catálogo de hasta 30 productos, formulario de contacto, preparada para Google y 30 días de cambios.
+- Siempre al día: $17.900 por mes, mínimo 6 meses, sin pago inicial. Todo lo del plan Negocio, una modificación por mes, hosting incluido y soporte por WhatsApp.
+- A medida: desde $190.000, se cotiza. Turnos, pedidos o reservas online y panel de carga.
+- Extras: +$8.000 por sección extra y +$6.000 cada 10 productos más. El precio final se confirma antes de arrancar.
+- Webs en marca blanca para agencias: condiciones a consultar por WhatsApp o email.
+
+## Cómo trabaja
+
+1. El cliente escribe por WhatsApp, por email o por el formulario de la web y cuenta qué hace su negocio.
+2. EscalaPro pasa el precio final, diseña la web y la ajusta con el cliente antes de publicarla.
+3. La publica y deja el link listo para compartir.
+
+## Dominio y hosting
+
+- La web puede funcionar con una dirección gratuita, del estilo tunegocio.pages.dev.
+- El dominio propio .com.ar se paga una vez por año a NIC Argentina y queda a nombre del cliente. EscalaPro ayuda con el trámite.
+- En los planes de pago único la publicación es gratis. En el mensual el hosting está incluido.
+- En los planes de pago único se entregan los archivos de la web.
+
+## Webs para agencias (marca blanca)
+
+EscalaPro arma las webs de los clientes de una agencia con la marca de la agencia, y la agencia se las entrega como propias. La agencia elige el hosting y el dominio, o recibe el código para alojar la web donde quiera.
+
+## Más información
+
+- Preguntas frecuentes: https://escalapro-landing.onrender.com/#preguntas
+- Planes: https://escalapro-landing.onrender.com/#planes
+- Contacto: https://escalapro-landing.onrender.com/#contacto
+- Política de privacidad: https://escalapro-landing.onrender.com/privacidad.html

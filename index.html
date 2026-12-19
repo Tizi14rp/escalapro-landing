@@ -3,16 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Páginas web para comercios y pymes en CABA · EscalaPro</title>
-  <meta name="description" content="Diseño de páginas web para comercios y pymes de CABA: locales gastronómicos, tiendas, bienestar y servicios. Desde $35.000 pago único o $17.900 por mes con hosting incluido. Armala y mirá el precio al instante." />
+  <title>Páginas web para comercios, pymes y agencias en CABA · EscalaPro</title>
+  <meta name="description" content="EscalaPro hace páginas web para comercios y pymes de CABA, y webs en marca blanca para agencias. Desde $35.000 pago único o $17.900 por mes con hosting incluido." />
+  <meta name="author" content="EscalaPro" />
+  <meta name="geo.region" content="AR-C" />
+  <meta name="geo.placename" content="Ciudad Autónoma de Buenos Aires" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://escalapro-landing.onrender.com/" />
+  <link rel="alternate" hreflang="es-AR" href="https://escalapro-landing.onrender.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://escalapro-landing.onrender.com/" />
+  <!-- Resumen en texto plano para asistentes de IA (ChatGPT, Gemini, Perplexity, Claude) -->
+  <link rel="alternate" type="text/plain" title="Resumen de EscalaPro para IA" href="https://escalapro-landing.onrender.com/llms.txt" />
   <!-- Google Search Console: pegá acá la etiqueta de verificación que te da Google
        (empieza con <meta name="google-site-verification" ...>) -->
   <meta property="og:locale" content="es_AR" />
   <meta property="og:site_name" content="EscalaPro" />
   <meta property="og:url" content="https://escalapro-landing.onrender.com/" />
-  <meta property="og:title" content="EscalaPro · Páginas web para tu negocio" />
+  <meta property="og:title" content="EscalaPro · Páginas web para tu negocio o tu agencia" />
   <meta property="og:description" content="Elegí las secciones, mirá cómo queda y cuánto sale. Pago único o abono mensual. Escribinos por WhatsApp." />
   <meta property="og:image" content="https://escalapro-landing.onrender.com/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -38,8 +45,9 @@
       "@type": "ProfessionalService",
       "@id": "https://escalapro-landing.onrender.com/#negocio",
       "name": "EscalaPro",
+      "alternateName": "EscalaPro Diseño Web",
       "url": "https://escalapro-landing.onrender.com/",
-      "description": "Diseño de páginas web para comercios y pymes de la Ciudad de Buenos Aires: gastronomía, tiendas, bienestar y servicios profesionales.",
+      "description": "EscalaPro es un estudio de diseño web de la Ciudad de Buenos Aires. Hace páginas web para comercios y pymes (gastronomía, tiendas, salud y bienestar, servicios profesionales) y webs en marca blanca para agencias de marketing, redes y diseño.",
       "logo": "https://escalapro-landing.onrender.com/assets/logo-icon.svg",
       "image": "https://escalapro-landing.onrender.com/assets/og-image.jpg",
       "telephone": "+5491149142079",
@@ -61,10 +69,39 @@
         }
       ],
       "priceRange": "$35.000 - $190.000",
+      "currenciesAccepted": "ARS",
       "sameAs": [
         "https://www.instagram.com/escalapro.ar/"
       ],
       "knowsLanguage": "es-AR",
+      "knowsAbout": [
+        "Diseño web",
+        "Páginas web para comercios",
+        "Landing pages",
+        "Cartas digitales con QR",
+        "Catálogos online",
+        "Webs en marca blanca para agencias",
+        "SEO local"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "ventas",
+          "telephone": "+5491149142079",
+          "email": "escalapro14@gmail.com",
+          "availableLanguage": "es",
+          "areaServed": "AR",
+          "url": "https://wa.me/5491149142079"
+        }
+      ],
+      "makesOffer": [
+        {
+          "@id": "https://escalapro-landing.onrender.com/#servicio-negocios"
+        },
+        {
+          "@id": "https://escalapro-landing.onrender.com/#servicio-agencias"
+        }
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Planes de páginas web",
@@ -106,8 +143,72 @@
             "price": "190000",
             "priceCurrency": "ARS",
             "url": "https://escalapro-landing.onrender.com/#planes"
+          },
+          {
+            "@type": "Offer",
+            "name": "Webs en marca blanca para agencias",
+            "description": "Webs para los clientes de agencias, con la marca de la agencia. Condiciones a consultar.",
+            "itemOffered": {
+              "@id": "https://escalapro-landing.onrender.com/#servicio-agencias"
+            },
+            "url": "https://escalapro-landing.onrender.com/#preguntas"
           }
         ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://escalapro-landing.onrender.com/#servicio-negocios",
+      "name": "Diseño de páginas web para comercios y pymes",
+      "serviceType": "Diseño web",
+      "description": "Páginas web para locales gastronómicos, tiendas, salud y bienestar y servicios profesionales, con WhatsApp, Instagram, mapa, horarios, carta o catálogo. Pago único o abono mensual con hosting incluido.",
+      "provider": {
+        "@id": "https://escalapro-landing.onrender.com/#negocio"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ciudad Autónoma de Buenos Aires"
+        },
+        {
+          "@type": "Country",
+          "name": "Argentina"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Comercios y pymes"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "ARS",
+        "lowPrice": "17900",
+        "highPrice": "190000",
+        "offerCount": "4"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://escalapro-landing.onrender.com/#servicio-agencias",
+      "name": "Webs en marca blanca para agencias",
+      "serviceType": "Desarrollo web en marca blanca",
+      "description": "EscalaPro arma las webs de los clientes de una agencia con la marca de la agencia, que las entrega como propias. La agencia elige el hosting y el dominio, o recibe el código para alojarla donde quiera. Condiciones a consultar.",
+      "provider": {
+        "@id": "https://escalapro-landing.onrender.com/#negocio"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ciudad Autónoma de Buenos Aires"
+        },
+        {
+          "@type": "Country",
+          "name": "Argentina"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Agencias de marketing, redes sociales y diseño"
       }
     },
     {
@@ -121,10 +222,73 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://escalapro-landing.onrender.com/#pagina",
+      "url": "https://escalapro-landing.onrender.com/",
+      "name": "Páginas web para comercios, pymes y agencias en CABA · EscalaPro",
+      "inLanguage": "es-AR",
+      "isPartOf": {
+        "@id": "https://escalapro-landing.onrender.com/#web"
+      },
+      "about": {
+        "@id": "https://escalapro-landing.onrender.com/#negocio"
+      },
+      "primaryImageOfPage": "https://escalapro-landing.onrender.com/assets/og-image.jpg",
+      "dateModified": "2026-12-19"
+    },
+    {
       "@type": "FAQPage",
       "@id": "https://escalapro-landing.onrender.com/#preguntas",
       "inLanguage": "es-AR",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es EscalaPro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EscalaPro es un estudio de diseño web de la Ciudad de Buenos Aires. Hacemos páginas web para comercios y pymes (locales gastronómicos, tiendas, salud y bienestar, servicios profesionales) y webs en marca blanca para agencias. Trabajamos por WhatsApp y te pasamos el precio final antes de arrancar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta una página web para un negocio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tenemos cuatro planes: Vidriera a $35.000 y Negocio a $89.000, los dos de pago único; Siempre al día a $17.900 por mes con hosting incluido (mínimo 6 meses); y webs a medida desde $190.000. El precio final depende de cuánto contenido tengas y te lo confirmamos antes de arrancar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacen webs para agencias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Si tenés una agencia de marketing, redes o diseño y tus clientes te piden web, la armamos nosotros con la marca de tu agencia y vos se la entregás como propia. La agencia elige el hosting y el dominio, o te pasamos el código para que la alojes donde quieras. Escribinos y te contamos las condiciones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito comprar un dominio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tu web puede funcionar con una dirección gratuita del estilo tunegocio.pages.dev. Si querés un dominio propio .com.ar, se paga una vez por año a NIC Argentina, queda a tu nombre y te ayudamos con el trámite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Mi web va a aparecer en Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las webs del plan Negocio y del mensual salen preparadas para Google, con títulos, descripciones y los datos de tu negocio cargados. El puesto en los resultados también depende del tiempo y de los links que lleven a tu web, así que no prometemos un lugar fijo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Trabajan solo en CABA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estamos en CABA, pero todo se hace por WhatsApp, así que podemos hacer webs para negocios de cualquier lugar de Argentina."
+          }
+        },
         {
           "@type": "Question",
           "name": "¿Puedo cambiar algo en el plan Vidriera después?",
@@ -411,6 +575,30 @@
       </div>
       <div class="faq">
         <details class="reveal">
+          <summary>¿Qué es EscalaPro?</summary>
+          <p>EscalaPro es un estudio de diseño web de la Ciudad de Buenos Aires. Hacemos páginas web para comercios y pymes (locales gastronómicos, tiendas, salud y bienestar, servicios profesionales) y webs en marca blanca para agencias. Trabajamos por WhatsApp y te pasamos el precio final antes de arrancar.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Cuánto cuesta una página web para un negocio?</summary>
+          <p>Tenemos cuatro planes: Vidriera a $35.000 y Negocio a $89.000, los dos de pago único; Siempre al día a $17.900 por mes con hosting incluido (mínimo 6 meses); y webs a medida desde $190.000. El precio final depende de cuánto contenido tengas y te lo confirmamos antes de arrancar.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Hacen webs para agencias?</summary>
+          <p>Sí. Si tenés una agencia de marketing, redes o diseño y tus clientes te piden web, la armamos nosotros con la marca de tu agencia y vos se la entregás como propia. La agencia elige el hosting y el dominio, o te pasamos el código para que la alojes donde quieras. Escribinos y te contamos las condiciones.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Necesito comprar un dominio?</summary>
+          <p>No. Tu web puede funcionar con una dirección gratuita del estilo tunegocio.pages.dev. Si querés un dominio propio .com.ar, se paga una vez por año a NIC Argentina, queda a tu nombre y te ayudamos con el trámite.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Mi web va a aparecer en Google?</summary>
+          <p>Las webs del plan Negocio y del mensual salen preparadas para Google, con títulos, descripciones y los datos de tu negocio cargados. El puesto en los resultados también depende del tiempo y de los links que lleven a tu web, así que no prometemos un lugar fijo.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Trabajan solo en CABA?</summary>
+          <p>Estamos en CABA, pero todo se hace por WhatsApp, así que podemos hacer webs para negocios de cualquier lugar de Argentina.</p>
+        </details>
+        <details class="reveal">
           <summary>¿Puedo cambiar algo en el plan Vidriera después?</summary>
           <p>Sí, pero cada cambio se cotiza aparte. Si sabés que vas a cambiar cosas seguido, te conviene el mensual: trae una modificación por mes.</p>
         </details>
@@ -493,7 +681,7 @@
   <footer class="foot">
     <div class="wrap foot-in">
       <a href="#top" class="brand"><img src="assets/logo-icon.svg" width="26" height="26" alt="" /><span>Escala<b>Pro</b></span></a>
-      <p>© 2026 EscalaPro · Diseño web en CABA. Precios en pesos argentinos.</p>
+      <p>© 2026 EscalaPro · Estudio de diseño web en la Ciudad de Buenos Aires para comercios, pymes y agencias. Precios en pesos argentinos.</p>
       <nav class="foot-links" aria-label="Legal"><a href="privacidad.html">Política de privacidad</a></nav>
     </div>
   </footer>

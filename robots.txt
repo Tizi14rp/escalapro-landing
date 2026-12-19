@@ -1,4 +1,24 @@
+# EscalaPro: buscadores y asistentes de IA pueden leer toda la web.
 User-agent: *
+Allow: /
+Disallow: /api/
+
+# Buscadores y asistentes de IA, nombrados para que quede claro que son bienvenidos
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
 Allow: /
 Disallow: /api/
 
